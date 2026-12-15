@@ -2,7 +2,7 @@
 
 import re
 
-_DURATION_PART = re.compile(r"(\d+)([hm])")
+_DURATION_PART = re.compile(r"(\d+)([hms])")
 
 
 def celsius_to_fahrenheit(celsius: float) -> float:
@@ -23,4 +23,6 @@ def parse_duration(text: str) -> int:
             total += int(amount) * 3600
         elif unit == "m":
             total += int(amount) * 60
+        elif unit == "s":
+            total += int(amount)
     return total
