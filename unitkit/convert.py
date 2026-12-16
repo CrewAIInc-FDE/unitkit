@@ -10,6 +10,11 @@ def celsius_to_fahrenheit(celsius: float) -> float:
     return celsius * 9 / 5 + 32
 
 
+def fahrenheit_to_celsius(fahrenheit: float) -> float:
+    """Convert degrees Fahrenheit to degrees Celsius."""
+    return (fahrenheit - 32) * 5 / 9
+
+
 def km_to_miles(km: float) -> int:
     """Convert kilometres to miles."""
     return round(km * 0.621371)

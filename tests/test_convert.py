@@ -1,11 +1,14 @@
 import unittest
 
-from unitkit import celsius_to_fahrenheit, km_to_miles, parse_duration
+from unitkit import celsius_to_fahrenheit, fahrenheit_to_celsius, km_to_miles, parse_duration
 
 
 class ConvertTests(unittest.TestCase):
     def test_celsius_to_fahrenheit(self):
         self.assertEqual(celsius_to_fahrenheit(100), 212)
+
+    def test_fahrenheit_to_celsius(self):
+        self.assertEqual(fahrenheit_to_celsius(212), 100)
 
     def test_km_to_miles(self):
         self.assertEqual(km_to_miles(10), 6)
