@@ -13,6 +13,11 @@ class ConvertTests(unittest.TestCase):
     def test_parse_duration_hours_and_minutes(self):
         self.assertEqual(parse_duration("1h30m"), 5400)
 
+    def test_parse_duration_seconds(self):
+        self.assertEqual(parse_duration("90s"), 90)
+        self.assertEqual(parse_duration("1m30s"), 90)
+        self.assertEqual(parse_duration("2h5s"), 7205)
+
 
 if __name__ == "__main__":
     unittest.main()
